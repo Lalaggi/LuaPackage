@@ -10,7 +10,7 @@ INCLUDE_DIR = ../include
 TARGET = $(BUILD_DIR)/pack_to_header
 EXTRACTOR = $(BUILD_DIR)/extract_tar
 SOURCE = pack_to_header.c
-EXTRACT_SRC = extract_tar.c
+EXTRACT_SRC = includedC.c
 HEADER = $(BUILD_DIR)/binary.h
 
 # Simple, robust Lua detection
