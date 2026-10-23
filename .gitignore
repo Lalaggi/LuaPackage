@@ -3,3 +3,6 @@
 build/
 extracted.*
 *.h
+
+# nested scratch repo (has its own remote; not a submodule dependency)
+LuaPackage/
